@@ -1,81 +1,58 @@
-# 3D Portfolio
+# Satyanarayana Merla — Portfolio
 
-![Portfolio Screenshot](/public/assets/readme_assets/screenshot.png)
+Personal portfolio built with Next.js, React, Tailwind CSS, and React Three Fiber.
 
-3D Portfolio is my personal portfolio website created using Next.js, Tailwind CSS, Three.js, React Three Fiber, and a collection of other technologies. This website showcases my skills, experiences, projects, and allows users to contact me. It also offers a dark and light theme to enhance the user experience.
+**Live website:** https://satyanarayana-merla.vercel.app/
 
-## Table of Contents
+## Portfolio sections
 
-1.  [Demo](#demo)
-2.  [Features](#features)
-3.  [Technologies Used](#technologies-used)
-4.  [Packages Used](#packages-used)
-5.  [Getting started](#getting-started)
-6.  [Project Structure](#project-structure)
-7.  [Author](#author)
+- **Hero:** Data engineering introduction with an interactive 3D workstation on desktop.
+- **About:** Engineering interests and working principles.
+- **Focus areas:** Data engineering, cloud and backend, financial data systems, and applied AI/ML.
+- **Experience:** Professional experience across data engineering, data science, freelance development, and Python development.
+- **Skills:** Languages and data processing, cloud infrastructure, databases, backend, and applied machine learning.
+- **Projects:** Public projects linked directly to their GitHub repositories.
+- **Contact:** Email, GitHub, LinkedIn, and Kaggle.
 
-## Demo
+The homepage uses responsive layouts and a CSS workstation fallback on smaller screens to avoid loading the 3D scene on mobile.
 
-You can see a live demo of the portfolio website at [https://satyanarayana-merla.vercel.app/](https://satyanarayana-merla.vercel.app/).
+## Technology
 
-## Features
+- Next.js 14
+- React 18
+- Tailwind CSS 3
+- Three.js and React Three Fiber
+- Framer Motion
+- next-themes
+- Vercel Analytics
 
--   **About Me**: A brief introduction about myself.
--   **Experience**: Highlighted my work experience.
--   **Skills**: Listed my skills and expertise.
--   **Projects**: Showcased my projects.
--   **Contact**: Provided a contact form for users to get in touch with me.
--   **Responsive Design**: The website is fully responsive to provide an optimal experience on all devices.
--   **Dark and Light Themes**: Users can switch between dark and light themes to suit their preferences.
+## Run locally
 
-## Technologies Used
-
--   [Next.js](https://nextjs.org)
--   [React](https://reactjs.dev)
--   [Tailwind CSS](https://tailwindcss.com)
--   [Three.js](https://threejs.org)
--   [React Three Fiber](https://github.com/pmndrs/react-three-fiber)
-
-## Packages Used
-
--   [react-parallax-tilt](https://www.npmjs.com/package/react-parallax-tilt)
--   [react-type-animation](https://www.npmjs.com/package/react-type-animation)
--   [react-vertical-timeline-component](https://www.npmjs.com/package/react-vertical-timeline-component)
-
-## Getting started
-
-1. Clone this repository to your local machine:
+Requirements: Node.js and npm.
 
 ```bash
-git clone https://github.com/Satyanaryana-Merla/3D-Portfolio
-```
-
-2. Change to the project directory:
-
-```bash
-cd 3d-portfolio
-```
-
-3. Install the project dependencies:
-
-```bash
-npm install
-```
-
-4. To run the development server:
-
-```bash
+git clone https://github.com/Satyanaryana-Merla/3D-Portfolio.git
+cd 3D-Portfolio
+npm ci
 npm run dev
 ```
 
-Open your web browser and visit http://localhost:3000 to see the website in action during development.
+Open http://localhost:3000.
 
-## Project Structure
+## Production build
 
-The project structure is organized as follows:
+```bash
+npm run build
+npm start
+```
 
--   `components`: React components used to build different sections of the portfolio.
--   `styles`: Styles and theme configurations, including the dark and light themes.
--   `public`: Static assets, such as images and fonts.
--   `pages`: Individual pages of the website.
--   `utils`: Utility functions or helper scripts.
+## Resume
+
+The downloadable resume is served from `public/document/Satyanarayana.pdf`.
+
+## Contact
+
+- Email: merlasatyanarayana123@gmail.com
+- LinkedIn: https://www.linkedin.com/in/satyanarayanamerla/
+- GitHub: https://github.com/Satyanaryana-Merla
+- Kaggle: https://www.kaggle.com/satyanarayanamerla
