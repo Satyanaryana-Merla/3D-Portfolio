@@ -18,6 +18,8 @@
   color: var(--p3d-text);
   font-family: "Manrope", Inter, system-ui, sans-serif;
   overflow: clip;
+  user-select: text;
+  -webkit-user-select: text;
 }
 .p3d-shell * { box-sizing: border-box; }
 .p3d-shell a { color: inherit; text-decoration: none; }
@@ -63,7 +65,8 @@
 .p3d-caption-bottom { bottom: 21px; right: 25px; display: flex; align-items: center; gap: 8px; }
 .p3d-caption-bottom i { width: 6px; height: 6px; border-radius: 50%; background: var(--p3d-cyan); box-shadow: 0 0 10px var(--p3d-cyan); }
 .p3d-computer-stage { position: absolute; inset: 44px 0 38px; z-index: 2; }
-.p3d-computer-stage > div { width: 100%; height: 100%; }
+.p3d-computer-stage > div, .p3d-computer-stage canvas { width: 100%; height: 100%; }
+.p3d-computer-stage canvas { display: block; }
 .p3d-computer-fallback { display: grid; place-items: center; height: 100%; }
 .p3d-fallback-core { border: 1px solid rgba(100, 228, 234, .5); border-radius: 18px; padding: 38px; color: var(--p3d-cyan); text-align: center; font: 700 21px/1.5 "DM Mono", monospace; background: rgba(10, 24, 43, .8); box-shadow: 0 0 70px rgba(69, 169, 207, .18); }
 .p3d-mobile-workstation { width: 210px; margin: 90px auto 0; }
